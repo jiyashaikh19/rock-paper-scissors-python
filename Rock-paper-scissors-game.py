@@ -1,3 +1,4 @@
+import random
 rock = '''
     _______
 ---'   ____)
@@ -27,7 +28,6 @@ scissors = '''
 game_images=[rock, paper, scissors]
 Choice=int(input('what do you choose? Type "0" for rock, "1" for paper or "2" for scissors:\n '))
 print(game_images[Choice])
-import random
 computer_choice=random.randint(0,2)
 print("computer chose:")
 print(game_images[computer_choice])
